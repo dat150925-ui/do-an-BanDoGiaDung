@@ -1,9 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>Website của tôi</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DatStory – Đồ gia dụng chất lượng cao</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Hello GitHub Pages</h1>
+
+<header>
+    <div class="logo">
+        <h2>DatStory</h2>
+        <span>Đồ gia dụng &amp; Nội thất</span>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html" class="active-link">Trang chủ</a></li>
+            <li><a href="sanpham.html">Sản phẩm</a></li>
+            <li><a href="labthuchanh.html">Lab thực hành</a></li>
+            <li><a href="giohang.html" class="cart-link">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a></li>
+            <li><a href="dangnhap.html" id="authLink">Đăng nhập</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Ngôi nhà của bạn<br><em>xứng đáng điều tốt nhất</em></h1>
+        <p>Đồ gia dụng cao cấp – Giá hợp lý – Giao hàng tận nơi</p>
+        <a href="sanpham.html" class="hero-btn">Khám phá ngay →</a>
+    </div>
+</section>
+
+<section class="products">
+    <h2 class="section-title">Sản phẩm nổi bật</h2>
+    <div class="product-grid" id="featuredProducts">
+        <!-- load bằng JS -->
+    </div>
+</section>
+
+<footer>
+    <div class="footer-brand">DatStory</div>
+    <p>© 2025 DatStory – Đồ gia dụng &amp; Nội thất chất lượng cao</p>
+</footer>
+
+<script src="js/taikhoan.js"></script>
+<script src="js/giohang.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

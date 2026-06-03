@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm – DatStory</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>DatStory</h2>
+        <span>Đồ gia dụng &amp; Nội thất</span>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="sanpham.html" class="active-link">Sản phẩm</a></li>
+            <li><a href="labthuchanh.html">Lab thực hành</a></li>
+            <li><a href="giohang.html">🛒 Giỏ hàng (<span id="cartCount">0</span>)</a></li>
+            <li><a href="dangnhap.html" id="authLink">Đăng nhập</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="products-page">
+    <h1>Tất cả sản phẩm</h1>
+
+    <div class="category-filter">
+        <button class="filter-btn active" data-category="all">🏠 Tất cả</button>
+        <button class="filter-btn" data-category="bep">🍳 Nhà bếp</button>
+        <button class="filter-btn" data-category="dientu">⚡ Thiết bị điện</button>
+        <button class="filter-btn" data-category="phongkhach">🛋️ Phòng khách</button>
+        <button class="filter-btn" data-category="phongngu">🛏️ Phòng ngủ</button>
+        <button class="filter-btn" data-category="vesinhnha">🧹 Vệ sinh nhà cửa</button>
+    </div>
+
+    <div class="product-grid" id="allProducts">
+        <!-- load từ JS -->
+    </div>
+</section>
+
+<footer>
+    <div class="footer-brand">DatStory</div>
+    <p>© 2025 DatStory – Đồ gia dụng &amp; Nội thất chất lượng cao</p>
+</footer>
+
+<script src="js/taikhoan.js"></script>
+<script src="js/giohang.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
